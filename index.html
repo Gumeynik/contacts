@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <title>Contact list</title>
+</head>
+<header>
+  <h1>Contact List on JS</h1>
+</header>
+<body>
+  <div class="overlay"></div>
+  <div class="contacts-panel">
+    <input class="contacts-panel__input" type="text" placeholder="Name" id="input-name">
+    <input class="contacts-panel__input" type="text" placeholder="Vacancy" id="input-vacancy">
+    <input class="contacts-panel__input" type="tel" id="input-phone" placeholder="Phone +7 XXX XXX XX XX" id="input-phone">
+    <button class="contacts-panel__btn" id="addBtn">Add</button>
+    <button class="contacts-panel__btn" id="clearBtn">Clear list</button>
+    <button class="contacts-panel__btn" id="searchBtn">search</button>
+  </div>
+  <div class="same-contact-error hidden"><p>Contact list can`t contain 2 equals contacts</p></div>
+
+  <div class="edit-popup js-none">
+    <button class="edit-popup__close-btn"><i class="fa-solid fa-xmark"></i></button>
+    <h2 class="edit-popup__tittle">Edit</Search></h2>
+    <input class="edit-popup__inp" id="edit-name">
+    <input class="edit-popup__inp" id="edit-vacancy">
+    <input class="edit-popup__inp" id="edit-phone">
+    <button class="edit-popup__btn">Edit</i></button>
+  </div>
+  
+  <div class="search-popup-block js-none">
+    <button class="search-popup-block__close-btn"><i class="fa-solid fa-xmark"></i></button>
+    <h2 class="search-popup-block__tittle">Search contact</Search></h2>
+    <input class="search-popup-block__inp" placeholder="Search...">
+    <div class="search-popup-block__contacts"></div>
+    <button class="search-popup-block__show-btn">Show all</i></button>
+  </div>
+
+
+
+  <div class="contacts-list">
+    <div class="contacts-list__left">
+      <div class="contacts-list__contact" id="A"><p>A</p></div>
+      <div class="contacts-list__contact" id="B"><p>B</p></div>
+      <div class="contacts-list__contact" id="C"><p>C</p></div>
+      <div class="contacts-list__contact" id="D"><p>D</p></div>
+      <div class="contacts-list__contact" id="E"><p>E</p></div>
+      <div class="contacts-list__contact" id="F"><p>F</p></div>
+      <div class="contacts-list__contact" id="G"><p>G</p></div>
+      <div class="contacts-list__contact" id="H"><p>H</p></div>
+      <div class="contacts-list__contact" id="I"><p>I</p></div>
+      <div class="contacts-list__contact" id="J"><p>J</p></div>
+      <div class="contacts-list__contact" id="K"><p>K</p></div>
+      <div class="contacts-list__contact" id="L"><p>L</p></div>
+      <div class="contacts-list__contact" id="M"><p>M</p></div>
+    </div>
+    <div class="contacts-list__right">
+      <div class="contacts-list__contact" id="N"><p>N</p></div>
+      <div class="contacts-list__contact" id="O"><p>O</p></div>
+      <div class="contacts-list__contact" id="P"><p>P</p></div>
+      <div class="contacts-list__contact" id="Q"><p>Q</p></div>
+      <div class="contacts-list__contact" id="R"><p>R</p></div>
+      <div class="contacts-list__contact" id="S"><p>S</p></div>
+      <div class="contacts-list__contact" id="T"><p>T</p></div>
+      <div class="contacts-list__contact" id="U"><p>U</p></div>
+      <div class="contacts-list__contact" id="V"><p>V</p></div>
+      <div class="contacts-list__contact" id="W"><p>W</p></div>
+      <div class="contacts-list__contact" id="X"><p>X</p></div>
+      <div class="contacts-list__contact" id="Y"><p>Y</p></div>
+      <div class="contacts-list__contact" id="Z"><p>Z</p></div>
+    </div>
+  </div>
+
+</body>
+<script src="index.js"></script>
+</html>
